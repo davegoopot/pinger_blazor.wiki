@@ -1,14 +1,8 @@
-<script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
-<script>mermaid.initialize({startOnLoad:true});</script>
+
 # Purpose
 
 To demo SignalR talking with Blazor WebAssembly. Application is a simple client application that displays messages broadcast from the SignalR server.
 
 # Mermaid.js Test
 
-<div class="mermaid">
-    graph TD
-    A[Client] --> B[Load Balancer]
-    B --> C[Server01]
-    B --> D[Server02]
-</div>
+[![](https://mermaid.ink/img/eyJjb2RlIjoiZ3JhcGggVERcbiAgICBBW0NsaWVudF0gLS0-IEJbTG9hZCBCYWxhbmNlcl1cbiAgICBCIC0tPiBDW1NlcnZlcjAxXVxuICAgIEIgLS0-IERbU2VydmVyMDJdXG4iLCJtZXJtYWlkIjp7InRoZW1lIjoiZGVmYXVsdCJ9LCJ1cGRhdGVFZGl0b3IiOmZhbHNlLCJhdXRvU3luYyI6dHJ1ZSwidXBkYXRlRGlhZ3JhbSI6ZmFsc2V9)](https://mermaid-js.github.io/mermaid-live-editor/edit/#eyJjb2RlIjoiZ3JhcGggVERcbiAgICBBW0NsaWVudF0gLS0-IEJbTG9hZCBCYWxhbmNlcl1cbiAgICBCIC0tPiBDW1NlcnZlcjAxXVxuICAgIEIgLS0-IERbU2VydmVyMDJdXG4iLCJtZXJtYWlkIjoie1xuICBcInRoZW1lXCI6IFwiZGVmYXVsdFwiXG59IiwidXBkYXRlRWRpdG9yIjpmYWxzZSwiYXV0b1N5bmMiOnRydWUsInVwZGF0ZURpYWdyYW0iOmZhbHNlfQ)
